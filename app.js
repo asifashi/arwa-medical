@@ -83,12 +83,16 @@ const P = [
   sp:[['ref',L('TRO-W23','TRO-W23')],['sample',L('Whole blood, serum or plasma','دم كامل أو مصل أو بلازما')],['tests',L('25 tests per box','25 اختبار في العلبة')],['use',L('Detection of cardiac troponin I','الكشف عن تروبونين القلب I')],IVD],
   v:[{c:'TRO-W23',i:'tro-w23',ok:1}]},
 ];
+const NB = s => s.replace(/ × /g, '\u00a0×\u00a0').replace(/(\d) (?=(?:mm|mL|tests?|tubes?|slides?|boxes|مم|مل|اختبار|أنبوب|شريحة|علب)(?![\w\u0600-\u06ff]))/g, '$1\u00a0');
+const tidy = o => { if (Array.isArray(o)) o.forEach(tidy); else if (o && typeof o === 'object') { if (typeof o.en === 'string' && typeof o.ar === 'string') { o.en = NB(o.en); o.ar = NB(o.ar); } else for (const k in o) { if (k === 'd' && typeof o[k] === 'string') o[k] = NB(o[k]); else tidy(o[k]); } } };
+tidy(P);
 const F = Object.fromEntries(P.map(f => [f.id, f]));
 const M = {}; P.forEach(f => f.v.forEach((v, i) => M[v.c] = {f, i}));
-const CATS = [{id:'tubes', n:L('Blood collection tubes','أنابيب سحب الدم'), p:L('Vacuum tubes from 0.5 to 9 mL in seven cap colours.','أنابيب مفرغة من 0.5 إلى 9 مل بسبعة ألوان للأغطية.'), im:['gel-clot-5','pt-1-8','edta-4']},
+const CATS = [{id:'tubes', n:L('Blood Collection Tubes','أنابيب سحب الدم'), p:L('Vacuum tubes from 0.5 to 9 mL in seven cap colours.','أنابيب مفرغة من 0.5 إلى 9 مل بسبعة ألوان للأغطية.'), im:['gel-clot-5','pt-1-8','edta-4']},
   {id:'micro', n:L('Microscopy','مستلزمات المجهر'), p:L('Plain and frosted slides, and cover glass.','شرائح سادة وبطرف مصنفر، وأغطية شرائح.'), im:['slides-7101','slides-7105']},
-  {id:'tests', n:L('Rapid tests','الاختبارات السريعة'), p:L('hCG, H. pylori, faecal occult blood and troponin I.','الحمل، جرثومة المعدة، الدم الخفي في البراز، والتروبونين I.'), im:['hcg-c23','tro-w23']}];
-const TICK = [['Gel & clot activator','جل ومنشط تخثر','#F2B200'],['Clot activator','منشط تخثر','#E0262B'],['EDTA K3','EDTA K3','#8E44AD'],['Lithium heparin','هيبارين الليثيوم','#1E9E5A'],['Sodium citrate','سترات الصوديوم','#38B6E8'],['Glucose','الجلوكوز','#98A2AE'],['ESR','ESR','#22262B'],['Micro tubes','أنابيب ميكرو','#8E44AD'],['Microscope slides','شرائح المجهر','#5A7184'],['Cover glass','أغطية الشرائح','#5A7184'],['hCG pregnancy tests','اختبارات الحمل hCG','#1F5FD6'],['H. pylori tests','اختبارات جرثومة المعدة','#1F5FD6'],['Faecal occult blood','الدم الخفي في البراز','#1F5FD6'],['Troponin I','التروبونين I','#1F5FD6']];
+  {id:'tests', n:L('Rapid Tests','الاختبارات السريعة'), p:L('hCG, H. pylori, faecal occult blood and troponin I.','الحمل، جرثومة المعدة، الدم الخفي في البراز، والتروبونين I.'), im:['hcg-c23','tro-w23']}];
+tidy(CATS);
+const TICK = [['Gel & Clot Activator','جل ومنشط تخثر','#F2B200'],['Clot Activator','منشط تخثر','#E0262B'],['EDTA K3','EDTA K3','#8E44AD'],['Lithium Heparin','هيبارين الليثيوم','#1E9E5A'],['Sodium Citrate','سترات الصوديوم','#38B6E8'],['Glucose','الجلوكوز','#98A2AE'],['ESR','ESR','#22262B'],['Micro Tubes','أنابيب ميكرو','#8E44AD'],['Microscope Slides','شرائح المجهر','#5A7184'],['Cover Glass','أغطية الشرائح','#5A7184'],['hCG Pregnancy Tests','اختبارات الحمل hCG','#1F5FD6'],['H. pylori Tests','اختبارات جرثومة المعدة','#1F5FD6'],['Faecal Occult Blood','الدم الخفي في البراز','#1F5FD6'],['Troponin I','التروبونين I','#1F5FD6']];
 const TUBES = ['gel-clot','clot','edta','heparin','citrate','glucose','esr'];
 const HERO = [['gel-clot',0],['edta',1],['clot',1],['citrate',0],['heparin',1],['hp-w23',0],['slides-7105',0],['glucose',0]];
 /* Selling units = the UOM each item is sold in on erppluss (tubes RACK, slides/cover glass/tests Box; HCG-U35 is stocked per single test).
@@ -100,33 +104,33 @@ const SELL = {
   box:   {u:'box',  per:0,               lot:1},
   cover: {u:'box',  per:0,               lot:1},
   test:  {u:'box',  per:25,  of:'test',  lot:1},
-  single:{u:'test', per:0,               lot:1, note:L('Single-test pack','عبوة اختبار منفرد')}};
+  single:{u:'test', per:0,               lot:1, note:L('Single-Test Pack','عبوة اختبار منفرد')}};
 const WORD = {rack:{en:['rack','racks'],ar:['حامل','حوامل']}, pack:{en:['pack','packs'],ar:['عبوة','عبوات']}, box:{en:['box','boxes'],ar:['علبة','علب']},
   tube:{en:['tube','tubes'],ar:['أنبوب','أنابيب']}, slide:{en:['slide','slides'],ar:['شريحة','شرائح']}, test:{en:['test','tests'],ar:['اختبار','اختبارات']}};
 const AR_BY = {rack:'بالحامل', pack:'بالعبوة', box:'بالعلبة', test:'بالاختبار'};
 
 const T = {
-en:{brand:'ARWA',tag:'Medical & laboratory supplies',nav_products:'Products',nav_guide:'Tube guide',nav_order:'How to order',nav_about:'About',nav_contact:'Contact',lang_btn:'العربية',quote:'Quote list',menu:'Menu',
- kick:'Wholesale laboratory supplies in Saudi Arabia',h1:['Blood collection tubes,','slides and rapid tests','for labs and clinics'],
+en:{brand:'ARWA',tag:'Medical & Laboratory Supplies',nav_products:'Products',nav_guide:'Tube Guide',nav_order:'How to Order',nav_about:'About',nav_contact:'Contact',lang_btn:'العربية',quote:'Quote List',menu:'Menu',
+ kick:'Wholesale Laboratory Supplies in Saudi Arabia',h1:['Blood Collection Tubes,','Slides and Rapid Tests','for Labs and Clinics'],
  lead:'Original TRUSTMOMED and ECOTEST products for hospitals, laboratories, clinics and pharmacies. Pick what you need, send us your list and get a quotation.',
- cta1:'Browse products',cta2:'Request a quotation',st1:'products',st2:'in stock today',st3:'tube types',
- range_h:'Product range',range_p:'Three ranges from two manufacturers, ready for laboratories, hospitals and clinics.',prods:'products',
- guide_h:'Choose the tube by cap colour',guide_p:'Tap a tube to see what it is for and which sizes we stock.',
- prod_h:'Products',search:'Search by name or code',all:'All',instock:'In stock only',cnt:'{n} products · {s} sizes',none:'No products match your search.',clear:'Clear filters',
- in:'In stock',out:'Out of stock',add:'Add',add_long:'Add to quote list',added:'Added',ml:'mL',qty:'Quantity',ask:'Ask about this product on WhatsApp',rel:'Related products',code:'Code',view:'View product',
- order_h:'How to order',s1h:'Choose products',s1p:'Add products and quantities to your quote list.',s2h:'Send your request',s2p:'Send it from the quote list with your facility name and city, or on WhatsApp.',s3h:'Get your quotation',s3p:'Our team replies with prices and delivery details.',
+ cta1:'Browse Products',cta2:'Request a Quotation',st1:'Products',st2:'In Stock Today',st3:'Tube Types',
+ range_h:'Product Range',range_p:'Three ranges from two manufacturers, ready for laboratories, hospitals and clinics.',prods:'Products',
+ guide_h:'Choose the Tube by Cap Colour',guide_p:'Tap a tube to see what it is for and which sizes we stock.',
+ prod_h:'Products',search:'Search by name or code',all:'All',instock:'In Stock Only',cnt:'{n} Products · {s} Sizes',none:'No products match your search.',clear:'Clear Filters',
+ in:'In Stock',out:'Out of Stock',add:'Add',add_long:'Add to Quote List',added:'Added',ml:'mL',qty:'Quantity',ask:'Ask About This Product on WhatsApp',rel:'Related Products',code:'Code',view:'View Product',
+ order_h:'How to Order',s1h:'Choose Products',s1p:'Add products and quantities to your quote list.',s2h:'Send Your Request',s2p:'Send it from the quote list with your facility name and city, or on WhatsApp.',s3h:'Get Your Quotation',s3p:'Our team replies with prices and delivery details.',
  about_h:'Arwa Abdullah Mohammed Alraba Trading Establishment',about_p:'A Riyadh-based supplier of laboratory consumables and rapid diagnostic tests for hospitals, laboratories, clinics and pharmacies across Saudi Arabia.',
- cr:'Commercial registration',vat:'VAT number',addr:'Address',addr_v:'3926 Zahr Al Lulu, Al Rayan District, Riyadh 14212',brands:'Brands',brands_v:'TRUSTMOMED by Ningbo Trustmomed Medical, China · ECOTEST by Assure Tech, China',r1:'partners trust us',r2:'orders in 2026',r3:'cities in Saudi Arabia',
- cta_h:'Send us your list and get a quotation',cta_p:'Add products to your quote list and send it to us, or message us directly on WhatsApp.',wa:'WhatsApp us',open_quote:'Open quote list',
+ cr:'Commercial Registration',vat:'VAT Number',addr:'Address',addr_v:'3926 Zahr Al Lulu, Al Rayan District, Riyadh 14212',brands:'Brands',brands_v:'TRUSTMOMED by Ningbo Trustmomed Medical, China · ECOTEST by Assure Tech, China',r1:'Partners Trust Us',r2:'Orders in 2026',r3:'Cities in Saudi Arabia',
+ cta_h:'Send Us Your List and Get a Quotation',cta_p:'Add products to your quote list and send it to us, or message us directly on WhatsApp.',wa:'WhatsApp Us',open_quote:'Open Quote List',
  foot_stock:'Stock status comes from our system. Updated 19 December 2026.',
- q_title:'Quote list',q_empty:'Your quote list is empty.',q_empty2:'Add products from the catalogue, then send us the list.',q_browse:'Browse products',
- f_name:'Your name',f_org:'Hospital, lab or clinic',f_city:'City',f_phone:'Mobile number',f_notes:'Notes (optional)',q_send:'Send on WhatsApp',q_copy:'Copy list',q_copied:'List copied',q_clear:'Clear list',q_remove:'Remove',
- m_title:'Quotation request',m_name:'Name',m_org:'Facility',m_city:'City',m_phone:'Phone',m_notes:'Notes',m_hello:'Hello, I would like a quotation for laboratory supplies.',m_ask:'Hello, I would like a price for',
+ q_title:'Quote List',q_empty:'Your quote list is empty.',q_empty2:'Add products from the catalogue, then send us the list.',q_browse:'Browse Products',
+ f_name:'Your Name',f_org:'Hospital, Lab or Clinic',f_city:'City',f_phone:'Mobile Number',f_notes:'Notes (Optional)',q_send:'Send on WhatsApp',q_copy:'Copy List',q_copied:'List Copied',q_clear:'Clear List',q_remove:'Remove',
+ m_title:'Quotation Request',m_name:'Name',m_org:'Facility',m_city:'City',m_phone:'Phone',m_notes:'Notes',m_hello:'Hello, I would like a quotation for laboratory supplies.',m_ask:'Hello, I would like a price for',
  toast:'Added to your quote list',items:'{n} items',
- q_go:'Send quotation request',q_sending:'Sending…',ok_h:'Request sent',ok_p:'Our sales team has your list and will contact you with prices and delivery details.',ok_ref:'Reference',ok_wa:'Send a copy on WhatsApp',ok_done:'Done',
+ q_go:'Send Quotation Request',q_sending:'Sending…',ok_h:'Request Sent',ok_p:'Our sales team has your list and will contact you with prices and delivery details.',ok_ref:'Reference',ok_wa:'Send a Copy on WhatsApp',ok_done:'Done',
  e_name:'Please enter your name.',e_org:'Please enter your hospital, lab or clinic.',e_city:'Please enter your city.',e_phone:'Please enter a mobile number we can call or message.',e_items:'Please check the products and quantities in your list.',
  e_net:'We could not send the request online just now. Please send the same list on WhatsApp.',e_prev:'This preview cannot connect to erppluss. On the live website the request goes straight into erppluss. You can still send it on WhatsApp.',
- k:{add:'Additive',mat:'Material',cap:'Cap colour',pack:'Pack',use:'Used for',dim:'Tube size',vol:'Volume',dims:'Size',thick:'Thickness',corner:'Corners',grade:'Grade',ref:'REF',sample:'Sample',tests:'Tests',ivd:'Intended use'}},
+ k:{add:'Additive',mat:'Material',cap:'Cap Colour',pack:'Pack',use:'Used For',dim:'Tube Size',vol:'Volume',dims:'Size',thick:'Thickness',corner:'Corners',grade:'Grade',ref:'REF',sample:'Sample',tests:'Tests',ivd:'Intended Use'}},
 ar:{brand:'أروى',tag:'للمستلزمات الطبية والمخبرية',nav_products:'المنتجات',nav_guide:'دليل الأنابيب',nav_order:'طريقة الطلب',nav_about:'من نحن',nav_contact:'تواصل معنا',lang_btn:'English',quote:'قائمة عرض السعر',menu:'القائمة',
  kick:'توريد مستلزمات المختبرات بالجملة في السعودية',h1:['أنابيب سحب الدم،','الشرائح والاختبارات السريعة','للمختبرات والعيادات'],
  lead:'منتجات TRUSTMOMED و ECOTEST الأصلية للمستشفيات والمختبرات والعيادات والصيدليات. اختر ما تحتاجه، وأرسل لنا القائمة، واحصل على عرض السعر.',
@@ -255,7 +259,7 @@ function matches(f){
   if (filt.inOnly && !famOk(f)) return false;
   const q = filt.q.trim().toLowerCase().replace(/\s+/g, ' ');
   if (!q) return true;
-  const hay = [f.n.en, f.n.ar, f.brand, f.ln.en, f.ln.ar, ...f.v.map(v => v.c + ' ' + (v.s || '') + 'ml')].join(' ').toLowerCase();
+  const hay = [f.n.en, f.n.ar, f.brand, f.ln.en, f.ln.ar, ...f.v.map(v => v.c + ' ' + (v.s || '') + 'ml')].join(' ').replace(/\u00a0/g, ' ').toLowerCase();
   return q.split(' ').every(w => hay.includes(w));
 }
 function cardHTML(f, i){
