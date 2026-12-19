@@ -536,3 +536,21 @@ h1 .ln>span{display:block}
 body{text-rendering:optimizeLegibility;font-kerning:normal;-moz-osx-font-smoothing:grayscale}
 h2,h3,.cat .h3,.qe .qe1,.qok h3{text-wrap:balance}
 p,dd,li,.lead{text-wrap:pretty}
+
+/* header buttons (2026-12-19): the quote list has its own icon (a clipboard), unlike the menu's three lines; its name stays on
+   one line; the menu button stands a little apart. When the bar gets narrow: the tagline goes first, then the language word,
+   and only when even that is not enough the quote list's name (app.js fitHeader adds .tight) */
+.lang,.qbtn,.mbtn{white-space:nowrap;flex-shrink:0}
+.qbtn .qt{line-height:1.1}
+.mbtn{margin-inline-start:4px}
+@media (max-width:640px){.logo small{display:none}}
+@media (max-width:560px){
+  .hd{gap:10px}.logo{gap:9px}.hr{gap:6px}.mbtn{margin:0}.lang,.mbtn{width:42px}
+  .qbtn{width:auto;padding:0 12px 0 11px;gap:6px;font-size:14px}.qbtn .qt{display:inline}
+}
+/* small laptops and tablets on their side: the links and the buttons stay on one line - the tagline makes room */
+nav.main{flex:none}
+nav.main a{white-space:nowrap}
+@media (min-width:981px) and (max-width:1240px){.logo small{display:none}nav.main a{padding-inline:11px}}
+.hd.tight .qbtn{width:44px;padding:0;justify-content:center}
+.hd.tight .qbtn .qt{display:none}

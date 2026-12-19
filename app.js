@@ -497,7 +497,17 @@ function renderAll(){
   applyText(); renderTicker(); renderCats(); renderRack(); renderChips(); renderGrid(false); renderQuote(); heroDots();
   const [id, vi] = HERO[heroI]; const f = F[id]; $('#sbrand').textContent = f.brand; $('#sname').textContent = fname(f, f.v[vi]); heroChips(f, f.v[vi]);
   if (modalId) $('#mod').innerHTML = modalHTML(F[modalId]), bindLens();
-  observeReveal();
+  observeReveal(); fitHeader();
+}
+/* header (2026-12-19): the quote list's name stays on one line; when the bar is too narrow for it (small phones, long
+   Arabic words) the button shows its icon only, so nothing wraps or runs off the screen */
+function fitHeader(){
+  const hd = document.querySelector('.hd'); if (!hd) return;
+  hd.classList.remove('tight');
+  const cs = getComputedStyle(hd), room = hd.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const kids = [...hd.children].filter(e => { const s = getComputedStyle(e); return s.display !== 'none' && s.position !== 'absolute'; });
+  const need = kids.reduce((t, e) => t + Math.max(e.getBoundingClientRect().width, e.scrollWidth), 0) + (parseFloat(cs.columnGap) || 0) * (kids.length - 1);
+  hd.classList.toggle('tight', need > room + 0.5);
 }
 function setLang(l){
   if (l === lang) return;
@@ -570,7 +580,8 @@ document.addEventListener('keydown', e => {
   }
 });
 addEventListener('hashchange', () => { const h = location.hash; if (h.startsWith('#p-') && F[h.slice(3)]) openModal(h.slice(3)); else if (modalId) closeModal(); });
-addEventListener('resize', () => movePill());
+addEventListener('resize', () => { movePill(); fitHeader(); });
+if (document.fonts) document.fonts.ready.then(fitHeader);
 
 /* header state + progress + spotlight + tilt + magnetic */
 let tick = false;
