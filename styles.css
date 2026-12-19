@@ -192,6 +192,7 @@ h1 .ln>span{display:block}
 
 /* categories */
 .cats{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}
+@media (min-width:901px){#range .wrap{padding-inline:clamp(20px,calc(15vw - 40px),300px)}}
 .cat{position:relative;display:flex;flex-direction:column;gap:18px;padding:clamp(18px,2vw,26px);border-radius:30px;background:var(--bg2);border:0;text-align:start;cursor:pointer;overflow:hidden;color:var(--ink);transition:transform .45s var(--ease),box-shadow .45s}
 .cat:hover{transform:translateY(-6px);box-shadow:0 40px 70px -40px rgb(10 37 64/.45)}
 .cat.big{grid-row:span 2}
