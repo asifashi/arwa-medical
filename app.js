@@ -7,9 +7,10 @@ const API = 'https://erppluss.com/api/method/arwa_quote_request';   // erppluss 
 const PREVIEW = !!self.claude || location.protocol === 'file:';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store = {get(k, d){try{const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v)}catch(e){return d}}, set(k, v){try{localStorage.setItem(k, JSON.stringify(v))}catch(e){}}};
-/* where the visitor came from: the ARWA medical e-mail links with ?src=email; kept 30 days, sent with a quote request */
+/* where the visitor came from: ?src=<erppluss Campaign name> (ads; the medical e-mail uses ?src=email) or utm_campaign;
+   kept 30 days, sent with a quote request so erppluss files it under that campaign */
 const SRC = (() => {
-  const p = (new URLSearchParams(location.search).get('src') || '').toLowerCase();
+  const u = new URLSearchParams(location.search), p = (u.get('src') || u.get('utm_campaign') || '').toLowerCase();
   if (/^[a-z0-9_-]{1,20}$/.test(p)) { store.set('arwa_src', {v: p, t: Date.now()}); return p; }
   const s = store.get('arwa_src', null);
   return s && s.v && Date.now() - s.t < 30 * 864e5 ? s.v : '';
