@@ -3,10 +3,17 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const HOVER = matchMedia('(hover: hover)').matches;
 const WA = '966510381069';
-const API = 'https://erppluss.com/api/method/arwa_quote_request';   // erppluss guest endpoint: saves a draft Quotation for the sales team
+const API = 'https://erppluss.com/api/method/arwa_quote_request';   // erppluss guest endpoint: saves the request as a CRM Opportunity for the sales team
 const PREVIEW = !!self.claude || location.protocol === 'file:';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store = {get(k, d){try{const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v)}catch(e){return d}}, set(k, v){try{localStorage.setItem(k, JSON.stringify(v))}catch(e){}}};
+/* where the visitor came from: the ARWA medical e-mail links with ?src=email; kept 30 days, sent with a quote request */
+const SRC = (() => {
+  const p = (new URLSearchParams(location.search).get('src') || '').toLowerCase();
+  if (/^[a-z0-9_-]{1,20}$/.test(p)) { store.set('arwa_src', {v: p, t: Date.now()}); return p; }
+  const s = store.get('arwa_src', null);
+  return s && s.v && Date.now() - s.t < 30 * 864e5 ? s.v : '';
+})();
 const L = (en, ar) => ({en, ar});
 const IMG = (n, s) => `img/${n}-${s}.webp`;
 
@@ -432,7 +439,7 @@ async function sendQuote(){
   qErr('');
   busy(true);
   const text = quoteText();
-  const body = new URLSearchParams({name:v('q-name'), org:v('q-org'), city:v('q-city'), phone:v('q-phone'), notes:v('q-notes'), lang,
+  const body = new URLSearchParams({name:v('q-name'), org:v('q-org'), city:v('q-city'), phone:v('q-phone'), notes:v('q-notes'), lang, src:SRC,
     website:$('#q-web').value, items:JSON.stringify(quote.map(q => ({c:q.c, q:q.q})))});
   const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 20000);
   try {
