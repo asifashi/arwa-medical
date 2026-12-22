@@ -140,15 +140,30 @@
   </section>
 
   <section class="band cta" id="contact" aria-labelledby="cta-h">
-    <div class="wrap cg">
+    <div class="wrap cg cg2">
       <div class="rv">
         <h2 id="cta-h" data-t="cta_h">Send Us Your List and Get a Quotation</h2>
         <p data-t="cta_p">Add products to your quote list and send it to us, or message us directly on WhatsApp.</p>
+        <div class="cbtn">
+          <a class="btn wa mag" id="wa-main" href="https://wa.me/966510381069" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .9c-1-.4-1.9-1.3-2.3-2.3l.9-1-1-2z"/></svg><span data-t="wa">WhatsApp Us</span></a>
+          <button class="btn light mag" type="button" data-qopen><span data-t="open_quote">Open Quote List</span></button>
+        </div>
       </div>
-      <div class="cbtn rv">
-        <a class="btn wa mag" id="wa-main" href="https://wa.me/966510381069" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .9c-1-.4-1.9-1.3-2.3-2.3l.9-1-1-2z"/></svg><span data-t="wa">WhatsApp Us</span></a>
-        <button class="btn light mag" type="button" data-qopen><span data-t="open_quote">Open Quote List</span></button>
-      </div>
+      <form class="eq rv" id="eq" novalidate aria-labelledby="eq-h">
+        <h3 id="eq-h" data-t="eq_h">Send an Enquiry</h3>
+        <p class="eqp" data-t="eq_p">Not ready for a quotation? Ask us anything and we will reply by phone or e-mail.</p>
+        <div class="eqg">
+          <label><span data-t="f_name">Your Name</span><input id="e-name" autocomplete="name" maxlength="80"></label>
+          <label><span data-t="f_phone">Mobile Number</span><input id="e-phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" dir="ltr"></label>
+          <label><span data-t="f_email">E-mail</span><input id="e-email" type="email" autocomplete="email" maxlength="140" dir="ltr"></label>
+          <label><span data-t="f_eorg">Company (Optional)</span><input id="e-org" autocomplete="organization" maxlength="140"></label>
+          <label class="w"><span data-t="f_msg">Your Question</span><textarea id="e-msg" rows="3" maxlength="1500"></textarea></label>
+        </div>
+        <div class="hp" aria-hidden="true"><label>Website<input id="e-web" tabindex="-1" autocomplete="off"></label></div>
+        <button type="button" class="btn" id="e-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12L20 4l-6 16-2.5-6.5z"/><path d="M11.5 13.5L20 4"/></svg><span data-t="eq_go">Send Enquiry</span></button>
+        <p class="eqm" id="e-out" role="status" aria-live="polite" hidden></p>
+        <a class="btn wa2" id="e-wa" href="https://wa.me/966510381069" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .9c-1-.4-1.9-1.3-2.3-2.3l.9-1-1-2z"/></svg><span data-t="q_send">Send on WhatsApp</span></a>
+      </form>
     </div>
   </section>
 </main>
@@ -188,10 +203,25 @@
     </div>
     <ul class="ql" id="ql"></ul>
     <form class="qf" id="qf" autocomplete="on" novalidate>
-      <label><span data-t="f_name">Your Name</span><input id="q-name" name="name" autocomplete="name"></label>
-      <label><span data-t="f_org">Hospital, Lab or Clinic</span><input id="q-org" name="organization" autocomplete="organization"></label>
-      <label><span data-t="f_city">City</span><input id="q-city" name="city" autocomplete="address-level2"></label>
-      <label><span data-t="f_phone">Mobile Number</span><input id="q-phone" name="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+      <div class="bt w"><span class="btl" id="q-btl" data-t="bt_l">Request As</span>
+        <div class="seg" id="q-bt" role="radiogroup" aria-labelledby="q-btl"><button type="button" role="radio" data-bt="company" aria-checked="true" data-t="bt_co">Company</button><button type="button" role="radio" data-bt="individual" aria-checked="false" data-t="bt_in">Individual</button></div>
+      </div>
+      <p class="zn" id="q-zn" data-t="zn">We require these details for ZATCA e-invoicing of companies: the name as in the CR, VAT number, CR number and national address.</p>
+      <fieldset class="co" id="q-co">
+        <label class="w"><span data-t="f_co">Company Name (as in CR)</span><input id="q-org" name="organization" autocomplete="organization" maxlength="140"></label>
+        <label id="q-vatw"><span data-t="f_vat">VAT Number</span><input id="q-vat" inputmode="numeric" maxlength="20" dir="ltr" autocomplete="off" data-ph="ph_vat"></label>
+        <label><span data-t="f_cr">CR Number</span><input id="q-cr" inputmode="numeric" maxlength="14" dir="ltr" autocomplete="off" data-ph="ph_cr"></label>
+        <label class="ck w"><input type="checkbox" id="q-novat"><span data-t="f_novat">Not Registered for VAT</span></label>
+        <p class="sub" data-t="f_addr">National Address</p>
+        <label><span data-t="f_bno">Building No.</span><input id="q-bno" inputmode="numeric" maxlength="6" dir="ltr" autocomplete="off" data-ph="ph_bno"></label>
+        <label><span data-t="f_street">Street</span><input id="q-street" autocomplete="address-line1" maxlength="140"></label>
+        <label><span data-t="f_district">District</span><input id="q-district" maxlength="80"></label>
+        <label><span data-t="f_city">City</span><input id="q-city" name="city" autocomplete="address-level2" maxlength="60"></label>
+        <label><span data-t="f_zip">Postal Code</span><input id="q-zip" inputmode="numeric" maxlength="7" dir="ltr" autocomplete="postal-code" data-ph="ph_zip"></label>
+      </fieldset>
+      <label><span data-t="f_name">Your Name</span><input id="q-name" name="name" autocomplete="name" maxlength="80"></label>
+      <label><span data-t="f_phone">Mobile Number</span><input id="q-phone" name="tel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" dir="ltr"></label>
+      <label class="w" id="q-emw"><span data-t="f_email">E-mail</span><input id="q-email" name="email" type="email" autocomplete="email" maxlength="140" dir="ltr"></label>
       <label class="w"><span data-t="f_notes">Notes (Optional)</span><textarea id="q-notes" name="notes" rows="2"></textarea></label>
       <div class="hp" aria-hidden="true"><label>Website<input id="q-web" name="website" tabindex="-1" autocomplete="off"></label></div>
       <p class="qerr" id="q-err" role="alert" hidden></p>

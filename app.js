@@ -126,7 +126,7 @@ en:{brand:'ARWA',tag:'Medical & Laboratory Supplies',nav_products:'Products',nav
  guide_h:'Choose the Tube by Cap Colour',guide_p:'Tap a tube to see what it is for and which sizes we stock.',
  prod_h:'Products',search:'Search by name or code',all:'All',instock:'In Stock Only',cnt:'{n} Products · {s} Sizes',none:'No products match your search.',clear:'Clear Filters',
  in:'In Stock',out:'Out of Stock',add:'Add',add_long:'Add to Quote List',added:'Added',ml:'mL',qty:'Quantity',ask:'Ask About This Product on WhatsApp',rel:'Related Products',code:'Code',view:'View Product',
- order_h:'How to Order',s1h:'Choose Products',s1p:'Add products and quantities to your quote list.',s2h:'Send Your Request',s2p:'Send it from the quote list with your facility name and city, or on WhatsApp.',s3h:'Get Your Quotation',s3p:'Our team replies with prices and delivery details.',
+ order_h:'How to Order',s1h:'Choose Products',s1p:'Add products and quantities to your quote list.',s2h:'Send Your Request',s2p:'Send it from the quote list with your company or personal details, or on WhatsApp.',s3h:'Get Your Quotation',s3p:'Our team replies with prices and delivery details.',
  about_h:'Arwa Abdullah Mohammed Alraba Trading Establishment',about_p:'A Riyadh-based supplier of laboratory consumables and rapid diagnostic tests for hospitals, laboratories, clinics and pharmacies across Saudi Arabia.',
  cr:'Commercial Registration',vat:'VAT Number',addr:'Address',addr_v:'3926 Zahr Al Lulu, Al Rayan District, Riyadh 14212',brands:'Brands',brands_v:'TRUSTMOMED by Ningbo Trustmomed Medical, China · ECOTEST by Assure Tech, China',r1:'Partners Trust Us',r2:'Orders in 2026',r3:'Cities in Saudi Arabia',
  cta_h:'Send Us Your List and Get a Quotation',cta_p:'Add products to your quote list and send it to us, or message us directly on WhatsApp.',wa:'WhatsApp Us',open_quote:'Open Quote List',
@@ -136,7 +136,14 @@ en:{brand:'ARWA',tag:'Medical & Laboratory Supplies',nav_products:'Products',nav
  m_title:'Quotation Request',m_name:'Name',m_org:'Facility',m_city:'City',m_phone:'Phone',m_notes:'Notes',m_hello:'Hello, I would like a quotation for laboratory supplies.',m_ask:'Hello, I would like a price for',
  toast:'Added to your quote list',items:'{n} items',
  q_go:'Send Quotation Request',q_sending:'Sending…',ok_h:'Request Sent',ok_p:'Our sales team has your list and will contact you with prices and delivery details.',ok_ref:'Reference',ok_wa:'Send a Copy on WhatsApp',ok_done:'Done',
- e_name:'Please enter your name.',e_org:'Please enter your hospital, lab or clinic.',e_city:'Please enter your city.',e_phone:'Please enter a mobile number we can call or message.',e_items:'Please check the products and quantities in your list.',
+ e_name:'Please enter your name.',e_org:'Please enter the company name as in the CR.',e_city:'Please enter your city.',e_phone:'Please enter a mobile number we can call or message.',e_items:'Please check the products and quantities in your list.',
+ e_vat:'Please enter the 15-digit VAT number (it starts and ends with 3), or tick Not Registered for VAT.',e_cr:'Please enter the 10-digit CR number.',e_bno:'Please enter the 4-digit building number.',e_street:'Please enter the street.',e_district:'Please enter the district.',e_zip:'Please enter the 5-digit postal code.',e_email:'Please enter a valid e-mail address.',e_msg:'Please write your question.',e_type:'Please choose Company or Individual.',
+ bt_l:'Request As',bt_co:'Company',bt_in:'Individual',zn:'We require these details for ZATCA e-invoicing of companies: the name as in the CR, VAT number, CR number and national address.',
+ f_co:'Company Name (as in CR)',f_vat:'VAT Number',f_cr:'CR Number',f_novat:'Not Registered for VAT',f_addr:'National Address',f_bno:'Building No.',f_street:'Street',f_district:'District',f_zip:'Postal Code',f_email:'E-mail',
+ ph_vat:'15 digits, starts and ends with 3',ph_cr:'10 digits',ph_bno:'4 digits',ph_zip:'5 digits',m_type:'Request as',m_novat:'Not registered for VAT',
+ eq_h:'Send an Enquiry',eq_p:'Not ready for a quotation? Ask us anything and we will reply by phone or e-mail.',f_eorg:'Company (Optional)',f_msg:'Your Question',eq_go:'Send Enquiry',
+ eq_ok:'Thank you. Your enquiry {ref} has reached our team. We will reply by phone or e-mail.',eq_already:'This enquiry has been sent. Change your question to send another one.',
+ eq_fail:'We could not send the enquiry online just now. Please send it on WhatsApp.',eq_wa:'Hello, I have a question about your laboratory supplies:',
  e_net:'We could not send the request online just now. Please send the same list on WhatsApp.',e_prev:'This preview cannot connect to erppluss. On the live website the request goes straight into erppluss. You can still send it on WhatsApp.',
  k:{add:'Additive',mat:'Material',cap:'Cap Colour',pack:'Pack',use:'Used For',dim:'Tube Size',vol:'Volume',dims:'Size',thick:'Thickness',corner:'Corners',grade:'Grade',ref:'REF',sample:'Sample',tests:'Tests',ivd:'Intended Use'}},
 ar:{brand:'أروى',tag:'للمستلزمات الطبية والمخبرية',nav_products:'المنتجات',nav_guide:'دليل الأنابيب',nav_order:'طريقة الطلب',nav_about:'من نحن',nav_contact:'تواصل معنا',lang_btn:'English',quote:'قائمة عرض السعر',menu:'القائمة',
@@ -147,7 +154,7 @@ ar:{brand:'أروى',tag:'للمستلزمات الطبية والمخبرية',
  guide_h:'اختر الأنبوب حسب لون الغطاء',guide_p:'اضغط على الأنبوب لمعرفة استخدامه والمقاسات المتوفرة لدينا.',
  prod_h:'المنتجات',search:'ابحث بالاسم أو الرمز',all:'الكل',instock:'المتوفر فقط',cnt:'المنتجات: {n} · المقاسات: {s}',none:'لا توجد منتجات مطابقة لبحثك.',clear:'مسح الفلاتر',
  in:'متوفر',out:'غير متوفر',add:'أضف',add_long:'أضف إلى قائمة عرض السعر',added:'تمت الإضافة',ml:'مل',qty:'الكمية',ask:'اسأل عن هذا المنتج عبر واتساب',rel:'منتجات ذات صلة',code:'الرمز',view:'عرض المنتج',
- order_h:'طريقة الطلب',s1h:'اختر المنتجات',s1p:'أضف المنتجات والكميات إلى قائمة عرض السعر.',s2h:'أرسل طلبك',s2p:'أرسله من قائمة عرض السعر مع اسم المنشأة والمدينة، أو عبر واتساب.',s3h:'استلم عرض السعر',s3p:'يرد فريقنا بالأسعار وتفاصيل التوصيل.',
+ order_h:'طريقة الطلب',s1h:'اختر المنتجات',s1p:'أضف المنتجات والكميات إلى قائمة عرض السعر.',s2h:'أرسل طلبك',s2p:'أرسله من قائمة عرض السعر مع بيانات منشأتك أو بياناتك الشخصية، أو عبر واتساب.',s3h:'استلم عرض السعر',s3p:'يرد فريقنا بالأسعار وتفاصيل التوصيل.',
  about_h:'مؤسسة أروى عبدالله محمد الربع للتجارة',about_p:'مورّد في الرياض لمستلزمات المختبرات والاختبارات التشخيصية السريعة للمستشفيات والمختبرات والعيادات والصيدليات في جميع أنحاء المملكة.',
  cr:'السجل التجاري',vat:'الرقم الضريبي',addr:'العنوان',addr_v:'3926 زهر اللؤلؤ، حي الريان، الرياض 14212',brands:'العلامات التجارية',brands_v:'TRUSTMOMED من Ningbo Trustmomed Medical، الصين · ECOTEST من Assure Tech، الصين',r1:'شريك يثق بنا',r2:'طلب في 2026',r3:'مدن في المملكة',
  cta_h:'أرسل لنا قائمتك واحصل على عرض السعر',cta_p:'أضف المنتجات إلى قائمة عرض السعر وأرسلها لنا، أو راسلنا مباشرة عبر واتساب.',wa:'راسلنا عبر واتساب',open_quote:'افتح قائمة عرض السعر',
@@ -157,7 +164,14 @@ ar:{brand:'أروى',tag:'للمستلزمات الطبية والمخبرية',
  m_title:'طلب عرض سعر',m_name:'الاسم',m_org:'المنشأة',m_city:'المدينة',m_phone:'الجوال',m_notes:'ملاحظات',m_hello:'مرحبًا، أرغب في عرض سعر لمستلزمات المختبر.',m_ask:'مرحبًا، أرغب في معرفة سعر',
  toast:'تمت الإضافة إلى قائمة عرض السعر',items:'عدد الأصناف: {n}',
  q_go:'أرسل طلب عرض السعر',q_sending:'جارٍ الإرسال…',ok_h:'تم إرسال الطلب',ok_p:'وصلت قائمتك إلى فريق المبيعات، وسنتواصل معك بالأسعار وتفاصيل التوصيل.',ok_ref:'الرقم المرجعي',ok_wa:'أرسل نسخة عبر واتساب',ok_done:'تم',
- e_name:'يرجى إدخال الاسم.',e_org:'يرجى إدخال اسم المستشفى أو المختبر أو العيادة.',e_city:'يرجى إدخال المدينة.',e_phone:'يرجى إدخال رقم جوال للتواصل معك.',e_items:'يرجى مراجعة المنتجات والكميات في القائمة.',
+ e_name:'يرجى إدخال الاسم.',e_org:'يرجى إدخال اسم المنشأة كما في السجل التجاري.',e_city:'يرجى إدخال المدينة.',e_phone:'يرجى إدخال رقم جوال للتواصل معك.',e_items:'يرجى مراجعة المنتجات والكميات في القائمة.',
+ e_vat:'يرجى إدخال الرقم الضريبي المكوّن من 15 رقمًا (يبدأ وينتهي بالرقم 3)، أو اختيار «غير مسجلة في ضريبة القيمة المضافة».',e_cr:'يرجى إدخال رقم السجل التجاري المكوّن من 10 أرقام.',e_bno:'يرجى إدخال رقم المبنى المكوّن من 4 أرقام.',e_street:'يرجى إدخال اسم الشارع.',e_district:'يرجى إدخال اسم الحي.',e_zip:'يرجى إدخال الرمز البريدي المكوّن من 5 أرقام.',e_email:'يرجى إدخال بريد إلكتروني صحيح.',e_msg:'يرجى كتابة سؤالك.',e_type:'يرجى اختيار شركة أو فرد.',
+ bt_l:'نوع الطلب',bt_co:'شركة أو مؤسسة',bt_in:'فرد',zn:'نحتاج هذه البيانات لإصدار الفاتورة الإلكترونية للشركات حسب متطلبات هيئة الزكاة والضريبة والجمارك (زاتكا): الاسم كما في السجل التجاري، والرقم الضريبي، ورقم السجل التجاري، والعنوان الوطني.',
+ f_co:'اسم المنشأة (كما في السجل التجاري)',f_vat:'الرقم الضريبي',f_cr:'رقم السجل التجاري',f_novat:'غير مسجلة في ضريبة القيمة المضافة',f_addr:'العنوان الوطني',f_bno:'رقم المبنى',f_street:'الشارع',f_district:'الحي',f_zip:'الرمز البريدي',f_email:'البريد الإلكتروني',
+ ph_vat:'15 رقمًا، يبدأ وينتهي بالرقم 3',ph_cr:'10 أرقام',ph_bno:'4 أرقام',ph_zip:'5 أرقام',m_type:'نوع الطلب',m_novat:'غير مسجلة في ضريبة القيمة المضافة',
+ eq_h:'أرسل استفسارًا',eq_p:'لست جاهزًا لطلب عرض سعر؟ اسألنا عن أي شيء، وسنرد عليك هاتفيًا أو عبر البريد الإلكتروني.',f_eorg:'المنشأة (اختياري)',f_msg:'سؤالك',eq_go:'أرسل الاستفسار',
+ eq_ok:'شكرًا لك. وصل استفسارك {ref} إلى فريقنا، وسنرد عليك هاتفيًا أو عبر البريد الإلكتروني.',eq_already:'تم إرسال هذا الاستفسار. غيّر سؤالك لإرسال استفسار آخر.',
+ eq_fail:'تعذّر إرسال الاستفسار عبر الموقع الآن. يرجى إرساله عبر واتساب.',eq_wa:'مرحبًا، لدي سؤال عن مستلزمات المختبر لديكم:',
  e_net:'تعذّر إرسال الطلب عبر الموقع الآن. يرجى إرسال القائمة نفسها عبر واتساب.',e_prev:'هذه المعاينة لا تتصل بنظام erppluss. في الموقع الفعلي يصل الطلب مباشرة إلى erppluss. ويمكنك إرساله عبر واتساب.',
  k:{add:'المادة المضافة',mat:'المادة',cap:'لون الغطاء',pack:'العبوة',use:'الاستخدام',dim:'مقاس الأنبوب',vol:'الحجم',dims:'المقاس',thick:'السماكة',corner:'الزوايا',grade:'الدرجة',ref:'الرمز المرجعي',sample:'العينة',tests:'عدد الاختبارات',ivd:'الاستخدام المقصود'}}
 };
@@ -202,6 +216,7 @@ function applyText(){
   $$('[data-t]').forEach(el => { const v = t(el.dataset.t); if (typeof v === 'string') el.textContent = v; });
   $('#h1').innerHTML = t('h1').map(x => `<span class="ln"><span>${esc(x)}</span></span>`).join(' ');
   $('#q').placeholder = t('search'); $('#q').setAttribute('aria-label', t('search'));
+  $$('[data-ph]').forEach(el => el.placeholder = t(el.dataset.ph));
   $('#wa-main').href = $('#fab').href = waLink(t('m_hello'));
   $('#sprev').setAttribute('aria-label', lang === 'ar' ? 'السابق' : 'Previous');
   $('#snext').setAttribute('aria-label', lang === 'ar' ? 'التالي' : 'Next');
@@ -368,12 +383,20 @@ function badge(bump){
   if (bump && !RM){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
 }
 function quoteText(){
-  const val = id => $(id).value.trim();
-  const lines = [`*${t('m_title')}*`];
-  [['m_name', '#q-name'], ['m_org', '#q-org'], ['m_city', '#q-city'], ['m_phone', '#q-phone']].forEach(([k, id]) => { if (val(id)) lines.push(`${t(k)}: ${val(id)}`); });
+  const val = id => $('#' + id).value.trim(), co = btype === 'company', lines = [`*${t('m_title')}*`];
+  const add = (k, v) => { if (v) lines.push(`${t(k)}: ${v}`); };
+  add('m_type', t(co ? 'bt_co' : 'bt_in'));
+  if (co){
+    add('f_co', val('q-org'));
+    add('f_vat', $('#q-novat').checked ? t('m_novat') : val('q-vat'));
+    add('f_cr', val('q-cr'));
+    add('f_addr', ['q-bno', 'q-street', 'q-district', 'q-city', 'q-zip'].map(val).filter(Boolean).join(lang === 'ar' ? '، ' : ', '));
+  }
+  add('m_name', val('q-name')); add('m_phone', val('q-phone'));
+  if (co) add('f_email', val('q-email'));
   lines.push('');
   quote.forEach((q, i) => { const {f, i: vi} = M[q.c], v = f.v[vi]; lines.push(`${i + 1}. ${fname(f, v)} (${v.c}) × ${qtyW(f, q.q)}`); });
-  if (val('#q-notes')) lines.push('', `${t('m_notes')}: ${val('#q-notes')}`);
+  if (val('q-notes')) lines.push('', `${t('m_notes')}: ${val('q-notes')}`);
   return lines.join('\n');
 }
 function updateSend(){
@@ -405,9 +428,25 @@ function closeDrawer(){
 }
 
 /* ---------- send the request to erppluss ---------- */
-let sentView = false;
-const ERRK = {'q-name':'e_name', 'q-org':'e_org', 'q-city':'e_city', 'q-phone':'e_phone'};
-const FIELD = {name:'q-name', org:'q-org', city:'q-city', phone:'q-phone'};
+/* 22 Dec 2026 (owner): a quotation request is made as a Company - everything a ZATCA standard tax invoice needs, all
+   mandatory (name as in the CR, VAT number or "not registered for VAT", CR number, national address, e-mail) - or as an
+   Individual (name + mobile only). erppluss checks the same rules and keeps the details on the Lead for the customer. */
+let sentView = false, btype = 'company';
+const QF = ['q-org', 'q-vat', 'q-cr', 'q-bno', 'q-street', 'q-district', 'q-city', 'q-zip', 'q-name', 'q-phone', 'q-email', 'q-notes'];
+const FIELD = {org:'q-org', vat:'q-vat', cr:'q-cr', bno:'q-bno', street:'q-street', district:'q-district', city:'q-city', zip:'q-zip', name:'q-name', phone:'q-phone', email:'q-email'};
+const ERRK = {'q-org':'e_org', 'q-vat':'e_vat', 'q-cr':'e_cr', 'q-bno':'e_bno', 'q-street':'e_street', 'q-district':'e_district', 'q-city':'e_city', 'q-zip':'e_zip', 'q-name':'e_name', 'q-phone':'e_phone', 'q-email':'e_email'};
+/* digits typed on any keyboard (Arabic-Indic, Persian) -> 0-9, everything else dropped */
+const digitsOf = s => String(s || '').replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/\D/g, '');
+const emailOk = s => /^[a-z0-9!#$%&'*+/=?^_`{|}~-]+(\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z0-9][a-z0-9-]*[a-z0-9]$/i.test(s);
+function saveForm(){ const o = {type:btype, novat:$('#q-novat').checked}; QF.forEach(id => o[id.slice(2)] = $('#' + id).value); store.set('arwa_form', o); }
+function novatSync(){ const n = $('#q-novat').checked; $('#q-vat').disabled = n; $('#q-vatw').classList.toggle('off', n); if (n) $('#q-vat').removeAttribute('aria-invalid'); }
+function setBt(v, boot){
+  btype = v === 'individual' ? 'individual' : 'company';
+  const co = btype === 'company';
+  $$('#q-bt [data-bt]').forEach(b => b.setAttribute('aria-checked', String(b.dataset.bt === btype)));
+  $('#q-co').hidden = $('#q-zn').hidden = $('#q-emw').hidden = !co;
+  if (!boot){ qErr(''); saveForm(); updateSend(); }
+}
 function qErr(msg, field, hl){
   const p = $('#q-err'); p.textContent = msg || ''; p.hidden = !msg;
   $$('#qf [aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
@@ -432,26 +471,94 @@ function resetSent(){
 }
 async function sendQuote(){
   if (!quote.length) return;
-  const v = id => $('#' + id).value.trim();
-  let bad = ['q-name', 'q-org', 'q-city'].find(id => v(id).length < 2);
-  const digits = v('q-phone').replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g, '');
-  if (!bad && (digits.length < 9 || digits.length > 15)) bad = 'q-phone';
+  const v = id => $('#' + id).value.trim(), co = btype === 'company', nv = $('#q-novat').checked, ph = digitsOf(v('q-phone'));
+  let bad = '';
+  if (co){
+    if (v('q-org').length < 2) bad = 'q-org';
+    else if (!nv && !/^3\d{13}3$/.test(digitsOf(v('q-vat')))) bad = 'q-vat';
+    else if (digitsOf(v('q-cr')).length !== 10) bad = 'q-cr';
+    else if (digitsOf(v('q-bno')).length !== 4) bad = 'q-bno';
+    else if (v('q-street').length < 2) bad = 'q-street';
+    else if (v('q-district').length < 2) bad = 'q-district';
+    else if (v('q-city').length < 2) bad = 'q-city';
+    else if (digitsOf(v('q-zip')).length !== 5) bad = 'q-zip';
+  }
+  if (!bad && v('q-name').length < 2) bad = 'q-name';
+  if (!bad && (ph.length < 9 || ph.length > 15)) bad = 'q-phone';
+  if (!bad && co && !emailOk(v('q-email'))) bad = 'q-email';
   if (bad){ qErr(t(ERRK[bad]), bad); return; }
   qErr('');
   busy(true);
   const text = quoteText();
-  const body = new URLSearchParams({name:v('q-name'), org:v('q-org'), city:v('q-city'), phone:v('q-phone'), notes:v('q-notes'), lang, src:SRC,
-    website:$('#q-web').value, items:JSON.stringify(quote.map(q => ({c:q.c, q:q.q})))});
+  const fd = {kind:'quote', ctype:btype, name:v('q-name'), phone:v('q-phone'), notes:v('q-notes'), lang, src:SRC,
+    website:$('#q-web').value, items:JSON.stringify(quote.map(q => ({c:q.c, q:q.q})))};
+  if (co) Object.assign(fd, {org:v('q-org'), vat:nv ? '' : v('q-vat'), novat:nv ? '1' : '', cr:v('q-cr'), bno:v('q-bno'), street:v('q-street'),
+    district:v('q-district'), city:v('q-city'), zip:v('q-zip'), email:v('q-email')});
   const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 20000);
   try {
-    const r = await fetch(API, {method:'POST', body, credentials:'omit', signal:ctl.signal});
+    const r = await fetch(API, {method:'POST', body:new URLSearchParams(fd), credentials:'omit', signal:ctl.signal});
     const m = (await r.json()).message;
     if (m && m.ok){ quote = []; saveQuote(); busy(false); renderQuote(); showSent(m.ref, text); return; }
     if (m && FIELD[m.err]) qErr(t(ERRK[FIELD[m.err]]), FIELD[m.err]);
     else if (m && m.err === 'items') qErr(t('e_items'));
+    else if (m && m.err === 'ctype') qErr(t('e_type'));
     else qErr(t(PREVIEW ? 'e_prev' : 'e_net'), null, true);
   } catch (err) { qErr(t(PREVIEW ? 'e_prev' : 'e_net'), null, true); }
   finally { clearTimeout(tm); if ($('#q-go').getAttribute('aria-busy') === 'true') busy(false); }
+}
+
+/* ---------- enquiry (22 Dec 2026): no quotation, just a question -> a Lead in erppluss for the sales team.
+   Name, mobile, e-mail and the question are required, so the team can call or write back. ---------- */
+const EF = ['e-name', 'e-phone', 'e-email', 'e-org', 'e-msg'];
+const EFIELD = {name:'e-name', phone:'e-phone', email:'e-email', notes:'e-msg'};
+const EERR = {'e-name':'e_name', 'e-phone':'e_phone', 'e-email':'e_email', 'e-msg':'e_msg'};
+let eBusy = false, eLast = null;
+const eSig = () => JSON.stringify(EF.map(id => $('#' + id).value.trim()));
+function eSay(k, ref, c){ eLast = k ? [k, ref, c] : null; eDraw(); }
+function eDraw(){
+  const p = $('#e-out'); if (!p) return;
+  p.hidden = !eLast; p.className = 'eqm' + (eLast && eLast[2] ? ' ' + eLast[2] : '');
+  p.textContent = eLast ? t(eLast[0]).replace('{ref}', eLast[1] ? `\u2066${eLast[1]}\u2069` : '') : '';
+}
+function eBtn(on){
+  const b = $('#e-go'); b.setAttribute('aria-busy', on ? 'true' : 'false');
+  b.innerHTML = on ? `<span class="spin" aria-hidden="true"></span><span>${esc(t('q_sending'))}</span>` : `${ICON.send}<span data-t="eq_go">${esc(t('eq_go'))}</span>`;
+}
+function eState(){
+  const sent = store.get('arwa_esent', '') === eSig();
+  $('#e-go').disabled = eBusy || sent;
+  if (sent && !eLast) eSay('eq_already', '', 'ok');
+}
+function enqText(){
+  const v = id => $('#' + id).value.trim();
+  return [t('eq_wa'), v('e-msg'), '', ...[['m_name', 'e-name'], ['m_org', 'e-org'], ['f_email', 'e-email']].filter(x => v(x[1])).map(x => `${t(x[0])}: ${v(x[1])}`)].join('\n');
+}
+async function sendEnq(){
+  if (eBusy || $('#e-go').disabled) return;
+  const v = id => $('#' + id).value.trim(), ph = digitsOf(v('e-phone'));
+  let bad = '';
+  if (v('e-name').length < 2) bad = 'e-name';
+  else if (ph.length < 9 || ph.length > 15) bad = 'e-phone';
+  else if (!emailOk(v('e-email'))) bad = 'e-email';
+  else if (v('e-msg').length < 2) bad = 'e-msg';
+  $$('#eq [aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
+  $('#e-wa').hidden = true;
+  if (bad){ const el = $('#' + bad); el.setAttribute('aria-invalid', 'true'); el.focus(); eSay(EERR[bad], '', 'bad'); return; }
+  const sig = eSig();
+  eBusy = true; eState(); eBtn(true); eSay(null);
+  let m = null;
+  try {
+    const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 20000);
+    const r = await fetch(API, {method:'POST', credentials:'omit', signal:ctl.signal, body:new URLSearchParams({kind:'enquiry', name:v('e-name'),
+      phone:v('e-phone'), email:v('e-email'), org:v('e-org'), notes:v('e-msg'), lang, src:SRC, website:$('#e-web').value})});
+    clearTimeout(tm);
+    m = r.ok ? (await r.json()).message : null;
+  } catch (err) { m = null; }
+  eBusy = false; eBtn(false);
+  if (m && m.ok){ store.set('arwa_esent', sig); eSay('eq_ok', m.ref, 'ok'); }
+  else if (m && EFIELD[m.err]){ const el = $('#' + EFIELD[m.err]); el.setAttribute('aria-invalid', 'true'); el.focus(); eSay(EERR[EFIELD[m.err]], '', 'bad'); }
+  else { eSay(PREVIEW ? 'e_prev' : 'eq_fail', '', 'bad'); $('#e-wa').href = waLink(enqText()); $('#e-wa').hidden = false; }
+  eState();
 }
 
 /* ---------- small effects ---------- */
@@ -505,7 +612,7 @@ function renderAll(){
   applyText(); renderTicker(); renderCats(); renderRack(); renderChips(); renderGrid(false); renderQuote(); heroDots();
   const [id, vi] = HERO[heroI]; const f = F[id]; $('#sbrand').textContent = f.brand; $('#sname').textContent = fname(f, f.v[vi]); heroChips(f, f.v[vi]);
   if (modalId) $('#mod').innerHTML = modalHTML(F[modalId]), bindLens();
-  observeReveal(); fitHeader();
+  observeReveal(); fitHeader(); eDraw();
 }
 /* header (2026-12-19): the quote list's name stays on one line; when the bar is too narrow for it (small phones, long
    Arabic words) the button shows its icon only, so nothing wraps or runs off the screen */
@@ -554,6 +661,7 @@ document.addEventListener('click', e => {
   if (d.tube){ pickTube(d.tube); return; }
   if (d.hero){ heroShow(+d.hero); heroPlay(); return; }
   if ('qopen' in d){ openDrawer(); return; }
+  if (d.bt){ setBt(d.bt); return; }
   if (d.qq){ const li = tg.closest('li'), q = quote.find(x => x.c === li.dataset.c); q.q = Math.max(1, stepQ(M[q.c].f, q.q, +d.qq)); saveQuote(); renderQuote(); return; }
   if ('rm' in d){ const li = tg.closest('li'), c = li.dataset.c; const done = () => { quote = quote.filter(x => x.c !== c); saveQuote(); renderQuote(); };
     if (RM) done(); else { li.classList.add('gone'); setTimeout(done, 330); } return; }
@@ -572,7 +680,12 @@ $('#plate').style.cursor = 'pointer';
 $('#q').addEventListener('input', e => { filt.q = e.target.value; renderGrid(false); });
 $('#onlyin').addEventListener('change', e => { filt.inOnly = e.target.checked; renderGrid(true); });
 $('#clr').addEventListener('click', () => { filt.q = ''; filt.cat = 'all'; filt.inOnly = false; $('#q').value = ''; $('#onlyin').checked = false; renderChips(); renderGrid(true); });
-$('#qf').addEventListener('input', () => { if (!$('#q-err').hidden) qErr(''); updateSend(); store.set('arwa_form', ['q-name','q-org','q-city','q-phone','q-notes'].map(id => $('#' + id).value)); });
+$('#qf').addEventListener('input', e => { if (!$('#q-err').hidden) qErr(''); e.target.removeAttribute && e.target.removeAttribute('aria-invalid'); updateSend(); saveForm(); });
+$('#q-novat').addEventListener('change', () => { novatSync(); qErr(''); updateSend(); saveForm(); });
+$('#q-bt').addEventListener('keydown', e => { if (!/Arrow(Left|Right|Up|Down)/.test(e.key)) return; e.preventDefault(); setBt(btype === 'company' ? 'individual' : 'company'); $(`#q-bt [data-bt="${btype}"]`).focus(); });
+$('#eq').addEventListener('input', e => { e.target.removeAttribute('aria-invalid'); const o = {}; EF.slice(0, 4).forEach(id => o[id] = $('#' + id).value); store.set('arwa_enq', o); $('#e-wa').hidden = true; eSay(null); eState(); });
+$('#eq').addEventListener('submit', e => { e.preventDefault(); sendEnq(); });
+$('#e-go').addEventListener('click', sendEnq);
 $('#qf').addEventListener('submit', e => e.preventDefault());
 $('#ql').addEventListener('change', e => { if (!e.target.matches('[data-qi]')) return; const c = e.target.closest('li').dataset.c, q = quote.find(x => x.c === c); q.q = Math.max(1, Math.round(+e.target.value) || 1); saveQuote(); renderQuote(); });
 $('#mod').addEventListener('input', e => { if (e.target.id === 'mqty' && modalId) $('#munit').textContent = unitLine(F[modalId], Math.max(1, Math.round(+e.target.value) || 1)); });
@@ -617,8 +730,15 @@ stage.addEventListener('touchend', e => { if (sx == null) return; const dx = e.c
 addEventListener('claude:export', e => e.detail.setRows('#grid', P.flatMap(f => f.v.map(v => ({Code:v.c, Product:f.n.en, Size:v.s ? v.s + ' mL' : '', Category:CATS.find(c => c.id === f.cat).n.en, Brand:f.brand, Stock:v.ok ? 'In stock' : 'Out of stock'})))));
 
 /* ---------- boot ---------- */
-const saved = store.get('arwa_form', null);
-if (Array.isArray(saved)) ['q-name','q-org','q-city','q-phone','q-notes'].forEach((id, i) => { if (saved[i]) $('#' + id).value = saved[i]; });
+/* details kept in this browser: the quote form (older pages kept 5 fields in a list) and the enquiry form */
+let saved = store.get('arwa_form', null);
+if (Array.isArray(saved)) saved = {name:saved[0], org:saved[1], city:saved[2], phone:saved[3], notes:saved[4]};
+if (saved && typeof saved === 'object'){ QF.forEach(id => { const x = saved[id.slice(2)]; if (x) $('#' + id).value = x; }); $('#q-novat').checked = !!saved.novat; }
+setBt(saved && saved.type, true); novatSync();
+const esaved = store.get('arwa_enq', null) || {};
+EF.slice(0, 4).forEach(id => { $('#' + id).value = esaved[id] || ''; });
+[['e-name', 'q-name'], ['e-phone', 'q-phone'], ['e-email', 'q-email']].forEach(([a, b]) => { if (!$('#' + a).value) $('#' + a).value = $('#' + b).value; });
+eState();
 if ('IntersectionObserver' in window && !RM){
   document.documentElement.classList.add('js');
   io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; en.target.classList.add('in'); io.unobserve(en.target); }), {rootMargin:'0px 0px -8% 0px', threshold:.08});

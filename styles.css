@@ -554,3 +554,39 @@ nav.main a{white-space:nowrap}
 @media (min-width:981px) and (max-width:1240px){.logo small{display:none}nav.main a{padding-inline:11px}}
 .hd.tight .qbtn{width:44px;padding:0;justify-content:center}
 .hd.tight .qbtn .qt{display:none}
+
+/* ---------- Company / Individual + ZATCA details, enquiry form (22 Dec 2026) ---------- */
+.qf [hidden]{display:none!important}
+.bt{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap}
+.btl{font-size:13.5px;color:var(--sub);font-weight:500}
+.seg{display:inline-flex;gap:2px;padding:4px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+.seg button{min-height:40px;padding:0 18px;border-radius:999px;border:0;background:none;color:var(--sub);font:600 14.5px/1 var(--fb);cursor:pointer;transition:background .25s,color .25s}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--bg)}
+.zn{grid-column:1/-1;margin:0;color:light-dark(#c81e1e,#ff8a7a);font-size:12.5px;line-height:1.5;font-weight:500}
+.co{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:0;padding:0;border:0;min-width:0}
+.co .sub{grid-column:1/-1;margin:6px 0 -4px;font:700 13.5px/1.4 var(--fh);color:var(--ink)}
+.qf label.ck{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink);cursor:pointer;min-height:32px}
+.qf label.ck input{width:20px;height:20px;min-height:0;padding:0;margin:0;flex:none;accent-color:var(--act)}
+.qf label.off{opacity:.45}
+.qf input::placeholder,.eq input::placeholder{color:color-mix(in srgb,var(--sub) 65%,transparent)}
+@media (max-width:420px){.co{grid-template-columns:minmax(0,1fr)}}
+.cta{overflow:clip}
+.cg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.cg2 .cbtn{margin-top:28px}
+@media (max-width:900px){.cg2{grid-template-columns:minmax(0,1fr)}}
+.eq{position:relative;display:grid;gap:14px;background:var(--panel);color:var(--ink);border-radius:28px;padding:clamp(20px,2.4vw,30px);box-shadow:0 40px 80px -40px rgb(0 0 0/.6)}
+.eq h3{margin:0;font:700 22px/1.25 var(--fh)}
+.cta .eq .eqp{margin:0;color:var(--sub);font-size:15px}
+.eqg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.eqg .w{grid-column:1/-1}
+.eq label{display:grid;gap:5px;font-size:13.5px;color:var(--sub);font-weight:500}
+.eq input,.eq textarea{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.4 var(--fb);padding:10px 12px;resize:vertical}
+.eq input:focus,.eq textarea:focus{outline:0;border-color:var(--act);box-shadow:0 0 0 4px color-mix(in srgb,var(--act) 16%,transparent)}
+.eq [aria-invalid=true]{border-color:var(--no);box-shadow:0 0 0 4px color-mix(in srgb,var(--no) 14%,transparent)}
+.eq .btn{width:100%}
+.cta .eq .eqm{margin:0;padding:10px 12px;border-radius:12px;font-size:14px;font-weight:500;line-height:1.45;color:var(--sub);background:var(--bg2)}
+.cta .eq .eqm.ok{color:var(--ok);background:color-mix(in srgb,var(--ok) 9%,var(--panel))}
+.cta .eq .eqm.bad{color:var(--no);background:color-mix(in srgb,var(--no) 9%,var(--panel))}
+.eq [hidden]{display:none!important}
+@media (max-width:520px){.eqg{grid-template-columns:minmax(0,1fr)}}
