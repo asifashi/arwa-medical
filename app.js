@@ -124,7 +124,7 @@ en:{brand:'ARWA',tag:'Medical & Laboratory Supplies',nav_products:'Products',nav
  cta1:'Browse Products',cta2:'Request a Quotation',st1:'Products',st2:'In Stock Today',st3:'Tube Types',
  range_h:'Product Range',range_p:'Three ranges from two manufacturers, ready for laboratories, hospitals and clinics.',prods:'Products',
  guide_h:'Choose the Tube by Cap Colour',guide_p:'Tap a tube to see what it is for and which sizes we stock.',
- prod_h:'Products',search:'Search by name or code',all:'All',instock:'In Stock Only',cnt:'{n} Products · {s} Sizes',none:'No products match your search.',clear:'Clear Filters',
+ prod_h:'Products',search:'Search by name or code',all:'All',instock:'In Stock Only',pdf:'Print Catalogue PDF',pdf_f:'Catalogue PDF',cnt:'{n} Products · {s} Sizes',none:'No products match your search.',clear:'Clear Filters',
  in:'In Stock',out:'Out of Stock',add:'Add',add_long:'Add to Quote List',added:'Added',ml:'mL',qty:'Quantity',ask:'Ask About This Product on WhatsApp',rel:'Related Products',code:'Code',view:'View Product',
  order_h:'How to Order',s1h:'Choose Products',s1p:'Add products and quantities to your quote list.',s2h:'Send Your Request',s2p:'Send it from the quote list with your company or personal details, or on WhatsApp.',s3h:'Get Your Quotation',s3p:'Our team replies with prices and delivery details.',
  about_h:'Arwa Abdullah Mohammed Alraba Trading Establishment',about_p:'A Riyadh-based supplier of laboratory consumables and rapid diagnostic tests for hospitals, laboratories, clinics and pharmacies across Saudi Arabia.',
@@ -152,7 +152,7 @@ ar:{brand:'أروى',tag:'للمستلزمات الطبية والمخبرية',
  cta1:'تصفح المنتجات',cta2:'اطلب عرض سعر',st1:'منتجات',st2:'متوفرة اليوم',st3:'أنواع من الأنابيب',
  range_h:'مجموعة المنتجات',range_p:'ثلاث فئات من مصنّعَين، جاهزة للمختبرات والمستشفيات والعيادات.',prods:'منتجات',
  guide_h:'اختر الأنبوب حسب لون الغطاء',guide_p:'اضغط على الأنبوب لمعرفة استخدامه والمقاسات المتوفرة لدينا.',
- prod_h:'المنتجات',search:'ابحث بالاسم أو الرمز',all:'الكل',instock:'المتوفر فقط',cnt:'المنتجات: {n} · المقاسات: {s}',none:'لا توجد منتجات مطابقة لبحثك.',clear:'مسح الفلاتر',
+ prod_h:'المنتجات',search:'ابحث بالاسم أو الرمز',all:'الكل',instock:'المتوفر فقط',pdf:'طباعة كتالوج PDF',pdf_f:'كتالوج PDF',cnt:'المنتجات: {n} · المقاسات: {s}',none:'لا توجد منتجات مطابقة لبحثك.',clear:'مسح الفلاتر',
  in:'متوفر',out:'غير متوفر',add:'أضف',add_long:'أضف إلى قائمة عرض السعر',added:'تمت الإضافة',ml:'مل',qty:'الكمية',ask:'اسأل عن هذا المنتج عبر واتساب',rel:'منتجات ذات صلة',code:'الرمز',view:'عرض المنتج',
  order_h:'طريقة الطلب',s1h:'اختر المنتجات',s1p:'أضف المنتجات والكميات إلى قائمة عرض السعر.',s2h:'أرسل طلبك',s2p:'أرسله من قائمة عرض السعر مع بيانات منشأتك أو بياناتك الشخصية، أو عبر واتساب.',s3h:'استلم عرض السعر',s3p:'يرد فريقنا بالأسعار وتفاصيل التوصيل.',
  about_h:'مؤسسة أروى عبدالله محمد الربع للتجارة',about_p:'مورّد في الرياض لمستلزمات المختبرات والاختبارات التشخيصية السريعة للمستشفيات والمختبرات والعيادات والصيدليات في جميع أنحاء المملكة.',
@@ -218,6 +218,7 @@ function applyText(){
   $('#q').placeholder = t('search'); $('#q').setAttribute('aria-label', t('search'));
   $$('[data-ph]').forEach(el => el.placeholder = t(el.dataset.ph));
   $('#wa-main').href = $('#fab').href = waLink(t('m_hello'));
+  $('#pdfb').href = $('#pdff').href = `pdf/Arwa-Medical-Catalogue-${lang === 'ar' ? 'AR' : 'EN'}.pdf`;   // printable A4 catalogue (tools/make_catalogue_pdf.py)
   $('#sprev').setAttribute('aria-label', lang === 'ar' ? 'السابق' : 'Previous');
   $('#snext').setAttribute('aria-label', lang === 'ar' ? 'التالي' : 'Next');
   $('#drx').setAttribute('aria-label', lang === 'ar' ? 'إغلاق' : 'Close');
